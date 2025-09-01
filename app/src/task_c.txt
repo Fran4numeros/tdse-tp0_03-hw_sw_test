@@ -1,0 +1,15 @@
+Realiza tareas sincronizada explícitamente con ticks, depende de HAL_SYSTICK_Callback()
+
+tiene 2 variabes contaoras: g_task_c_cnt (contador de ejecuciones) y g_task_c_tick_cnt (contador de ticks pendientes, actualizado en HAL_SYSTICK_Callback() desde app.c)
+
+task_c_init() inicializa y loguea.
+
+task_c_update() realiza 4 tareas: 
+
+Desactiva interrupciones (CPSID i), revisa si hay ticks pendientes.
+
+Si los hay, los consume. 
+
+Ejecuta el código de la tarea.
+
+Vuelve a chequear si aún hay ticks pendientes.

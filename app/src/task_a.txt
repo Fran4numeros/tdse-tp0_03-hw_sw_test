@@ -1,0 +1,15 @@
+Simula una tarea que ejecuta código bloqueante.
+
+Utiliza la variable g_task_a_cnt.
+
+task_a_init() inicializa la tarea y loguea que está corriendo.
+
+Ahi se usa LOGGER_INFO() que cuando se usa aumenta drasticamente el tiempo de ejecucion, lo cual aumenta el g_app_runtime_us, como Tambien el WCET
+
+task_a_update() deja espacio para 3 TEST
+
+TEST_0: ejecuta un bucle “ocupado” (for hasta 1000), simulando consumo de CPU.
+
+TEST_1: llama a HAL_Delay(20), bloqueo real de 20 ms.
+
+TEST_2: espacio reservado para experimentar.

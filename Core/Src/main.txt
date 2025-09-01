@@ -1,0 +1,8 @@
+Se incluyen las librerias y primitivas.
+
+Inicializa Hal_Init() para los drivers y propiedades.
+
+Configura el reloj con SystemClock_Config() que setea los osciladores
+
+Entre en el bucle while(1), ahi es donde es ejecutada la logica del programa
+

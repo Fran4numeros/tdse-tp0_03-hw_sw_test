@@ -1,0 +1,9 @@
+Llama a las libraries y las variable globales como g_app_runtime_us que toma el tiempo de ejecucion del programa. 
+
+Arranca utilizando app_init() inicializa logger, tareas y contadores.
+
+Dentro del while(1), app_update() revisa si hay ticks pendientes. Si los hay, ejecuta todas las tareas (task_a_update, task_b_update, task_c_update).
+
+Mide y guarda los tiempos de ejecución con DWT.
+
+El SysTick se encarga de generar los ticks que disparan la ejecución.

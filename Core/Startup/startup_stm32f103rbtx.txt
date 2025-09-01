@@ -1,0 +1,6 @@
+Inicializa el modulo (start up) Tambien es ejecutado luego de un reset
+
+Con el uso de Reset_Handler() Inicializa la memoria, Llama al SystemInit para configurar el reloj interno, inicializa los contructores de C++, Y llama al main() para inicializar
+
+Define la tabla de vectores 
+

@@ -1,0 +1,11 @@
+Realiza tareas no bloqueantes
+
+task_b_init() inicializa y loguea.
+
+task_b_update() realiza 3 tests
+
+TEST_0: usa un contador local (task_b_cnt) que se incrementa hasta 50 y se reinicia, sin bloquear.
+
+TEST_1: controla el tiempo usando HAL_GetTick()
+
+TEST_2: reservado.
